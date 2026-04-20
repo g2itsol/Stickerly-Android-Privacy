@@ -1,0 +1,1 @@
+# Stickerly-Android-Privacy
